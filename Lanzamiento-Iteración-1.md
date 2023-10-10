@@ -17,8 +17,6 @@
 
 # Reglas de Funcionamiento
 
-# Reglas de Funcionamiento
-
 ### Comunicación:
 
 1. Comunicación clara y transparente: Se tendrá una comunicación abierta y honesta. Todos los miembros del equipo deben compartir información de manera clara y transparente, evitando malentendidos y asegurándose de que todos estén al tanto de los avances y los obstáculos del proyecto.
