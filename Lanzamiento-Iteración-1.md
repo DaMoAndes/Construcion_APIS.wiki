@@ -13,5 +13,5 @@
 | Mroales Aguilar | David | [d.moralesa2@uniandes.edu.co](mailto:d.moralesa2@uniandes.edu.co) | DaMoAndes| Si|
 | Melo | Nombres| Email Uniandes | Usuario github |No|
 | Escobar Pinzón | Nicolás Eduardo| ne.escobar@uniandes.edu.co | nicolasuniandes |No|
-| Apellidos | Nombres| Email Uniandes | Usuario github |No|
+| Padilla Caviedes | Luis Eduardo| l.padillac2@uniandes.edu.co | CaviedesGitHub |No|
 
