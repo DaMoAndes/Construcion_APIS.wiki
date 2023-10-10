@@ -11,7 +11,7 @@
 | Apellidos | Nombres| Email Uniandes | Usuario github |¿Es líder?|
 |-------------|-------------|-------------|----------|-------|
 | Mroales Aguilar | David | [d.moralesa2@uniandes.edu.co](mailto:d.moralesa2@uniandes.edu.co) | DaMoAndes| Si|
-| Apellidos | Nombres| Email Uniandes | Usuario github |No|
+| Melo | Nombres| Email Uniandes | Usuario github |No|
 | Apellidos | Nombres| Email Uniandes | Usuario github |No|
 | Apellidos | Nombres| Email Uniandes | Usuario github |No|
 
