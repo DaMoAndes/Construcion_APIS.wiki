@@ -1,7 +1,12 @@
 
 ***
 
-| Columna 1   | Columna 2   |
+| Nombre Equipo  | "API Alchemists"|
 |-------------|-------------|
-| Fila 1, Col 1 | Fila 1, Col 2 |
-| Fila 2, Col 1 | Fila 2, Col 2 |
+| Horario de reuniones | Miércoles 7 PM - Sábado 11 AM|
+
+
+|Conformación Equipo   |
+|-------------|-------------|-------------|
+| Apellidos | Nombres| Email Uniandes | Fila 2, Col 2 
+
