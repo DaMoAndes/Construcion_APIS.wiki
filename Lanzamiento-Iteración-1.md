@@ -6,7 +6,7 @@
 | Horario de reuniones | Miércoles 7 PM - Sábado 11 AM|
 
 
-|Conformación Equipo |-------------|-------------|----------|-------|
+|Conformación Equipo |-------------------|
 |-------------|-------------|-------------|----------|-------|
 | Apellidos | Nombres| Email Uniandes | Usuario github |¿Es líder?|
 
