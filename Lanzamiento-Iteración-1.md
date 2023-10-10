@@ -22,7 +22,7 @@
 #### Comunicación clara y transparente: Se tendrá una comunicación abierta y honesta. Todos los miembros del equipo deben compartir información de manera clara y transparente, evitando malentendidos y asegurándose de que todos estén al tanto de los avances y los obstáculos del proyecto.
 Escucha activa: Se fomentará la escucha activa entre los miembros del equipo. Esto implica no solo hablar, sino también prestar atención a las ideas y preocupaciones de los demás.
 Documentación completa: Se documentarán las decisiones importantes, cambios en el proyecto y problemas encontrados. Se utilizarán herramientas colaborativas como wikis o sistemas de seguimiento de problemas para mantener un registro actualizado y accesible para todos los miembros del equipo.
-Puntualidad:
+Puntualidad:   
 Cumplimiento de plazos: Se establecerán plazos realistas para que todos los miembros del equipo se comprometan a cumplirlos. La puntualidad es esencial para evitar retrasos en el proyecto.
 Comunicación anticipada de retrasos: Si un miembro del equipo anticipa que no podrá cumplir con un plazo, debe comunicarlo de inmediato. Esto brinda la oportunidad de ajustar el plan y evitar problemas mayores.
 Planificación adecuada: Se realizará una planificación cuidadosa y realista al principio del proyecto. Esto incluye la estimación precisa del tiempo necesario para cada tarea y la asignación adecuada de recursos. Una planificación sólida reduce la presión de los plazos y mejora la puntualidad.
