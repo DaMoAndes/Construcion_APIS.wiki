@@ -17,7 +17,7 @@
 
 # Reglas de Funcionamiento
 
-### Comunicación:
+-- Comunicación:
 
 #### Comunicación clara y transparente: Se tendrá una comunicación abierta y honesta. Todos los miembros del equipo deben compartir información de manera clara y transparente, evitando malentendidos y asegurándose de que todos estén al tanto de los avances y los obstáculos del proyecto.
 Escucha activa: Se fomentará la escucha activa entre los miembros del equipo. Esto implica no solo hablar, sino también prestar atención a las ideas y preocupaciones de los demás.
